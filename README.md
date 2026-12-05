@@ -7,6 +7,8 @@
 
 ### [▶ Try it live: circuitverse-playground.vercel.app](https://circuitverse-playground.vercel.app)
 
+### [🎬 Watch the demo video (2 min)](https://youtu.be/MU0w-2Qvh_4)
+
 Built by **JannieOps** · built for the X Layer TapeOut Accelerate hackathon
 
 ![Circuits](https://img.shields.io/badge/circuits-TapeOut%20·%20X%20Layer%20mainnet-5ae3d2)
@@ -16,6 +18,10 @@ Built by **JannieOps** · built for the X Layer TapeOut Accelerate hackathon
 ![ethers](https://img.shields.io/badge/ethers-v6-4b4f8c)
 
 </div>
+
+[![Watch the CircuitVerse demo on YouTube](https://img.youtube.com/vi/MU0w-2Qvh_4/maxresdefault.jpg)](https://youtu.be/MU0w-2Qvh_4)
+
+<p align="center"><em>Click the image to watch the demo on YouTube.</em></p>
 
 ![The CircuitVerse landing page](docs/screenshots/laptop-hero.png)
 
