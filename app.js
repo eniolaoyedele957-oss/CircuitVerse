@@ -1476,7 +1476,6 @@ verify.retry.addEventListener('click', () => verifyRunOnTapeout(verify.result));
 function initializeTapeoutPanel() {
   const card = document.getElementById('realworld-card');
   const note = document.getElementById('realworld-note');
-  const status = document.getElementById('tapeout-network-status');
   let loading = false;
   let loaded = false;
 
@@ -1502,8 +1501,7 @@ function initializeTapeoutPanel() {
         countUp(element, info[element.dataset.moves], { locale: true, duration: 1300 });
       });
       setNote('Read live from circuitInfo(1) on X Layer just now. We only read its size here; we don’t evaluate it.');
-      status.classList.remove('is-busy');
-      status.lastChild.textContent = ' LIVE';
+      card.classList.remove('is-loading');
       loaded = true;
       for (const [key, id] of [['nand', TAPEOUT.circuits.NAND], ['xor', TAPEOUT.circuits.XOR]]) {
         const gates = (await readCircuitInfo(TAPEOUT.processor, id)).gateCount;
@@ -1512,8 +1510,6 @@ function initializeTapeoutPanel() {
     } catch (error) {
       if (!loaded) {
         setNote(friendlyTapeoutError(error), true);
-        status.classList.add('is-busy');
-        status.lastChild.textContent = ' RPC BUSY';
       }
     } finally {
       loading = false;
