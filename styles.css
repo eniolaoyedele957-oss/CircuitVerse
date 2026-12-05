@@ -415,8 +415,6 @@ kbd { border: 1px solid #293943; border-radius: 3px; padding: 2px 4px; font: inh
 .arena-intro h2, .about-copy h2 { font-size: 28px; letter-spacing: -1.2px; line-height: 1.25; margin: 14px 0 10px; }
 .arena-intro p, .about-copy p { color: #8797a0; line-height: 1.8; font-size: 11px; max-width: 340px; margin: 0 0 17px; }
 .arena-board-head { height: 44px; display: flex; justify-content: space-between; align-items: center; padding: 0 14px; color: #bbc9ce; border-bottom: 1px solid #1d2b35; font: 8px var(--mono); letter-spacing: .5px; }
-.arena-board-head span:last-child { display: flex; align-items: center; gap: 7px; color: #6d807f; }
-.arena-board-head .status-dot { width: 5px; height: 5px; }
 .arena-row { display: grid; grid-template-columns: .55fr 2fr 1fr .65fr; align-items: center; padding: 0 14px; }
 .arena-column-head { height: 30px; color: #62737d; font: 7px var(--mono); border-bottom: 1px solid #1a2832; }
 .user-row { height: 57px; color: #d0dcdf; font-size: 10px; }
@@ -649,7 +647,6 @@ kbd { border: 1px solid #293943; border-radius: 3px; padding: 2px 4px; font: inh
 :root[data-theme="light"] .challenge-completion { color: #63777c; }
 :root[data-theme="light"] .arena-intro p, :root[data-theme="light"] .about-copy p { color: #566c76; }
 :root[data-theme="light"] .arena-board-head { color: #3c535d; border-color: #dce5e8; }
-:root[data-theme="light"] .arena-board-head span:last-child { color: #536e6c; }
 :root[data-theme="light"] .arena-column-head { color: #637780; border-color: #dce5e8; }
 :root[data-theme="light"] .user-row { color: #203640; }
 :root[data-theme="light"] .pilot-name small { color: #60757e; }
